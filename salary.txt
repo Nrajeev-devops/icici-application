@@ -1,0 +1,2 @@
+Employee Salary Details
+Basic Salary: 30000
